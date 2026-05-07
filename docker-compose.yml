@@ -1,11 +1,12 @@
-version: '3.8'
-
-services:
+﻿services:
   web:
-    build: .
+    build:
+      context: .
+      dockerfile: Dockerfile
     ports:
       - "3000:3000"
     environment:
-      - OPENWEATHER_API_KEY=${OPENWEATHER_API_KEY}
-    env_file:
-      - .env.local
+      NODE_ENV: production
+      PORT: 3000
+      DATABASE_URL: file:./prisma/dev.db
+    restart: unless-stopped
