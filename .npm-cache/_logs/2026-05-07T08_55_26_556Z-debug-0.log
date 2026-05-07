@@ -1,0 +1,18 @@
+0 verbose cli C:\nodejs\node.exe C:\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.12.1
+2 info using node@v26.0.0
+3 silly config load:file:C:\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\project\ToDoList-main\.npmrc
+5 silly config load:file:C:\Users\patho\.npmrc
+6 silly config load:file:C:\Users\patho\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm exec prisma migrate dev --name init
+8 verbose argv "exec" "--" "prisma" "migrate" "dev" "--name" "init"
+9 verbose logfile logs-max:10 dir:C:\project\ToDoList-main\.npm-cache\_logs\2026-05-07T08_55_26_556Z-
+10 verbose logfile C:\project\ToDoList-main\.npm-cache\_logs\2026-05-07T08_55_26_556Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd C:\project\ToDoList-main
+13 verbose os Windows_NT 10.0.26200
+14 verbose node v26.0.0
+15 verbose npm  v11.12.1
+16 verbose exit 1
+17 verbose code 1

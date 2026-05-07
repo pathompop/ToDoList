@@ -1,0 +1,53 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           Int        @id @default(autoincrement())
+  username     String     @unique
+  email        String     @unique
+  passwordHash String
+  activities   Activity[]
+  categories   Category[]
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+}
+
+model Category {
+  id         Int        @id @default(autoincrement())
+  name       String
+  userId     Int
+  user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  activities Activity[]
+  createdAt  DateTime   @default(now())
+  updatedAt  DateTime   @updatedAt
+
+  @@unique([userId, name])
+}
+
+model Activity {
+  id           Int          @id @default(autoincrement())
+  title        String
+  scheduledAt  DateTime
+  scheduleType ScheduleType @default(ONE_TIME)
+  completed    Boolean      @default(false)
+  userId       Int
+  categoryId   Int?
+  user         User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  category     Category?    @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  createdAt    DateTime     @default(now())
+  updatedAt    DateTime     @updatedAt
+
+  @@index([userId, scheduledAt])
+  @@index([userId, scheduleType])
+}
+
+enum ScheduleType {
+  ONE_TIME
+  ROUTINE
+}

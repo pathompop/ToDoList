@@ -1,0 +1,25 @@
+0 verbose cli C:\nodejs\node.exe C:\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.12.1
+2 info using node@v26.0.0
+3 silly config load:file:C:\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\project\ToDoList-main\.npmrc
+5 silly config load:file:C:\Users\patho\.npmrc
+6 silly config load:file:C:\Users\patho\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install zod
+8 verbose argv "install" "zod" "--ignore-scripts"
+9 verbose logfile logs-max:10 dir:C:\project\ToDoList-main\.npm-cache\_logs\2026-05-07T09_02_20_569Z-
+10 verbose logfile C:\project\ToDoList-main\.npm-cache\_logs\2026-05-07T09_02_20_569Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4395630592 maxSize:1098907648 maxEntrySize:549453824
+13 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+14 silly idealTree buildDeps
+15 silly fetch manifest zod@*
+16 silly packumentCache full:https://registry.npmjs.org/zod cache-miss
+17 http fetch GET https://registry.npmjs.org/zod attempt 1 failed with EACCES
+18 http fetch GET https://registry.npmjs.org/zod attempt 2 failed with EACCES
+19 http fetch GET https://registry.npmjs.org/zod attempt 3 failed with EACCES
+20 silly placeDep ROOT zod@ REPLACE for: todolist@0.1.0 want: *
+21 silly fetch manifest zod-validation-error@^3.5.0 || ^4.0.0
+22 silly packumentCache full:https://registry.npmjs.org/zod-validation-error cache-miss
+23 http fetch GET https://registry.npmjs.org/zod-validation-error attempt 1 failed with EACCES
+24 http fetch GET https://registry.npmjs.org/zod-validation-error attempt 2 failed with EACCES
